@@ -80,6 +80,30 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://opengameart.org/content/lab-assets
    Status: batch-approved source pack for picking only script-relevant props; inspect contents and avoid duplicate props already individually selected.
 
+19. **Open-top laboratory environment starter scene** — full lab/cleanroom layout with modular floor, wall bays and a long bench run; GLB, CC0 1.0, approximately 97.5k triangles / 2.1 MB. Use as environment base/reference; remove or hide duplicate benches/props already tracked and keep camera-facing walls open for vertical shots.
+   Source: https://3dassets.dev/assets/science-laboratory-and-cleanroom-laborat-fe14c4c6-starter-scene
+   Status: batch-added per user request to build the surrounding environment; inspect scene and optimize before production.
+
+20. **Modular laboratory wall bay** — 2 m wide × 2.7 m high wall module with coved skirting and dado band; GLB, CC0 1.0, 156 triangles.
+   Source: https://3dassets.dev/assets/science-laboratory-and-cleanroom-lab-wall-module-d46ccd96
+   Status: batch-added as environment-building block for extensions, side walls and corridor/background depth.
+
+21. **Cleanroom partition panel** — modular panel with vertical edge channels and bottom rail; GLB, CC0 1.0, 60 triangles.
+   Source: https://kernelcad.com/catalog/lab-infrastructure/cleanroom-partition-panel/
+   Status: batch-added as a lightweight environment wall/partition option; verify download and dimensions.
+
+22. **Laboratory refrigerator** — full-height white lab fridge with glass door, shelves and generic reagent bottles; GLB, CC0, approximately 14.2 MB.
+   Source: https://www.innerscene.com/tools/library/3d-parts/lab-fridge-b1cc2532
+   Status: batch-added as background set dressing; acquire/import only if it fits the shot layout and memory budget.
+
+## Environment and animation direction (batch-approved)
+
+- Build a complete laboratory set around the approved bench: floor plane with subtle tile seams, modular rear/side walls, open-top ceiling area, overhead cleanroom lights, cabinets and selective background equipment.
+- Keep one wall/camera side open or use removable wall sections so the vertical camera can see the researcher and action.
+- Use soft cool-white overhead key lighting, neutral fill, controlled rim light, contact shadows, light atmospheric depth, and a clean science-lab palette; keep yogurt and ant action visually readable.
+- Animate camera moves and scene elements as shot-specific actions: slow push-ins, rack focus, parallax, practical indicator lights, subtle monitor/UI motion, door/lid actions where supported, ant transform animation, and controlled particle/crumb/liquid motion. Use authored animation/rigging; do not imply static props animate by themselves.
+- Environment assets are candidate/source references until their actual files are downloaded, checked and imported. Avoid duplicate benches and props from the starter scene.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
