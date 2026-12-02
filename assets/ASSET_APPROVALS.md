@@ -44,6 +44,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://grab3d.com/models/props/beaker/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+10. **Pipette set** — set of seven glass pipettes in a stand with measuring marks and a pipette filler bulb; GLB, listed CC0 1.0 (candidate listing); approximately 1 MB.
+   Source: https://grab3d.com/models/props/pipette/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
