@@ -64,6 +64,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://kernelcad.com/catalog/medical/lab-incubator/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+15. **Analytical balance** — precision digital laboratory weighing scale with glass draft shield, weighing pan and display; GLB, candidate listing reports CC0 1.0; 1,332 triangles, approximately 492 KB.
+   Source: https://tevy.dev/models/analytical-balance
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
