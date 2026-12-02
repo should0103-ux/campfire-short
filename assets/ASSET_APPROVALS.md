@@ -56,6 +56,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://grab3d.com/models/props/lab-funnel/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+13. **Laboratory safety goggles** — clear wraparound lens with colored frame and elastic strap; GLB, candidate listing reports CC0 1.0; 10,560 triangles, approximately 572 KB.
+   Source: https://grab3d.com/models/props/safety-goggles/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
