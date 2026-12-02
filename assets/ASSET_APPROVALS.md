@@ -48,6 +48,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://grab3d.com/models/props/pipette/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+11. **Benchtop laboratory centrifuge** — white housing, open lid, visible rotor chamber and front control panel; GLB, candidate listing reports CC0 1.0; 18,636 triangles, approximately 1.4 MB.
+   Source: https://mint.gg/free-3d-models/benchtop-lab-centrifuge
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
