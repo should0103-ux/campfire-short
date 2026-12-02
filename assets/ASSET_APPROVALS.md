@@ -36,6 +36,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://tevy.dev/models/compound-microscope
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+8. **Petri dish with agar/culture colonies** — open dish with agar and colony dots, lid beside it and stacked dishes; GLB, listed CC0 1.0; 18,400 triangles, about 786 KB.
+   Source: https://grab3d.com/models/props/petri-dish/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
