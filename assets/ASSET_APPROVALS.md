@@ -68,6 +68,18 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://tevy.dev/models/analytical-balance
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+16. **Laboratory wash-up station** — deep sink, drainboard and splash panel; free GLB, CC0 1.0; 322 triangles.
+   Source: https://kernelcad.com/catalog/lab-infrastructure/laboratory-washup-station/
+   Status: added under user's request to handle remaining ordinary lab props in one batch; verify downloaded file before import.
+
+17. **Laboratory wall eyewash station** — wall-mounted paired bowls and twin spray heads; free GLB, CC0 1.0; 224 triangles.
+   Source: https://kernelcad.com/catalog/lab-infrastructure/laboratory-wall-eyewash-station/
+   Status: added under user's request to handle remaining ordinary lab props in one batch; verify downloaded file before import.
+
+18. **Lab Assets prop pack** — MilkAndBanana/OpenGameArt; free ZIP (~9.1 MB), GLB/FBX, CC0. Contains glassware, clamps, burners, measuring equipment, machines, lab counters and PPE.
+   Source: https://opengameart.org/content/lab-assets
+   Status: batch-approved source pack for picking only script-relevant props; inspect contents and avoid duplicate props already individually selected.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
