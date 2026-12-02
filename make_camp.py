@@ -163,6 +163,21 @@ imp("wooden_bucket_01", (1.95, 0.85, 0.0), math.radians(15), 1.0)
 CHARS = ["3hC2i0CTuO", "5EGWBMpuXq", "7pn3R6hPvE", "BTALZymknF", "Btfn3G5Xv4",
          "DojKLcO34E", "I1gTjmuK2m", "JFrLIKqvCH", "Yg2bQZO6Hj", "gKLBoRsyKe", "kZ3DmIoGip"]
 
+
+def action_fcurves(act):
+    """Blender 4.4+ keeps curves in layers/strips/channelbags; older keeps act.fcurves."""
+    try:
+        if hasattr(act, "fcurves") and len(act.fcurves):
+            return list(act.fcurves)
+    except Exception:
+        pass
+    out = []
+    for layer in getattr(act, "layers", []):
+        for strip in layer.strips:
+            for cb in getattr(strip, "channelbags", []):
+                out.extend(cb.fcurves)
+    return out
+
 def add_char(idx, loc, rotz, action_kind="Idle", scale=1.0):
     """Import a rigged character and play one of its baked animations."""
     name = CHARS[idx % len(CHARS)]
@@ -186,23 +201,68 @@ def add_char(idx, loc, rotz, action_kind="Idle", scale=1.0):
         if arm.animation_data is None:
             arm.animation_data_create()
         arm.animation_data.action = pick
-        # stagger each character's clip so they don't move in lockstep
         try:
             arm.animation_data.action_slot = arm.animation_data.action_suitable_slots[0]
         except Exception:
             pass
+        # The baked clips are only ~1-2s. Left as a plain action they play once
+        # and then freeze for the rest of the film. A CYCLES f-curve modifier makes
+        # every channel repeat forever, and each character's keys are shifted so
+        # the crowd never moves in lockstep.
+        try:
+            f0, f1 = pick.frame_range
+            length = max(1.0, f1 - f0)
+            phase = (idx * 3.7) % length
+            _fcs = action_fcurves(pick)
+            for fc in _fcs:
+                if phase:
+                    for kp in fc.keyframe_points:
+                        kp.co.x -= phase
+                        kp.handle_left.x -= phase
+                        kp.handle_right.x -= phase
+                fc.update()
+                if not any(m.type == "CYCLES" for m in fc.modifiers):
+                    fc.modifiers.new("CYCLES")
+            try:
+                arm.animation_data.action_slot = arm.animation_data.action_suitable_slots[0]
+            except Exception:
+                pass
+            print("ANIM %-3d %-26s len %.0f phase %.1f curves %d" % (
+                idx, pick.name.split("|")[-1], length, phase, len(_fcs)), flush=True)
+        except Exception as e:
+            print("ANIM FAIL", idx, e, flush=True)
     return new, acts
 
 CAST = []
-# the warrior on the stump, facing the fire
-CAST.append(add_char(0, (STUMP.x, STUMP.y, 0.30), math.radians(95), "Idle")[0])
-# the line of heroes standing behind the fire
-LINE = [(-2.6, 3.4), (-1.15, 3.9), (0.35, 4.05), (1.85, 3.75), (3.25, 3.2),
-        (-3.4, 5.4), (-1.0, 5.9), (1.4, 5.85), (3.6, 5.3)]
-for i, (x, y) in enumerate(LINE):
-    CAST.append(add_char(i + 1, (x, y, 0.0), math.radians(178 + rnd.uniform(-12, 12)), "Idle")[0])
+WALKERS = []   # (root_object, start_xy, direction, metres_per_second)
+
+def cast(idx, xy, rotz, clip, walk=None):
+    objs, _ = add_char(idx, (xy[0], xy[1], 0.0), rotz, clip)
+    roots = [o for o in objs if o.parent is None]
+    if walk:
+        for r in roots:
+            WALKERS.append((r, (r.location.x, r.location.y), walk[0], walk[1]))
+    CAST.append(objs)
+    return roots
+
+# the warrior sitting at the fire (stump height)
+warrior, _ = add_char(0, (STUMP.x, STUMP.y, 0.30), math.radians(95), "Interact")
+CAST.append(warrior)
+
+# three heroes walking in toward the fire
+cast(1, (-3.9, 6.4), math.radians(186), "Walk", ((0.55, -1.0), 0.30))
+cast(2, (3.4, 6.9), math.radians(174), "Walk", ((-0.40, -1.0), 0.26))
+cast(3, (-1.9, 8.6), math.radians(180), "Walk", ((0.15, -1.0), 0.22))
+
+# the line already standing at the fire
+cast(4, (-2.5, 3.4), math.radians(178), "Interact")
+cast(5, (-1.0, 3.9), math.radians(184), "Wave")
+cast(6, (0.4, 4.05), math.radians(176), "Interact")
+cast(7, (1.9, 3.75), math.radians(182), "Interact")
+cast(8, (3.2, 3.2), math.radians(172), "Wave")
+
 # the hooded watcher at the treeline
-CAST.append(add_char(10, (-7.4, 12.5, 0.0), math.radians(200), "Idle")[0])
+cast(10, (-7.4, 12.5), math.radians(200), "Interact")
 
 # ---------------------------------------------------------------- lighting
 world = bpy.data.worlds.new("Night"); sc.world = world; world.use_nodes = True
@@ -331,6 +391,12 @@ for f in frames:
     p, t, lens, fstop, dof = PLAN[f - 1]
     aim(p, t, lens, fstop, dof)
     sc.frame_set(f)
+    # walkers advance toward the fire so the crowd visibly moves
+    for root, base, direction, speed in WALKERS:
+        d = Vector((direction[0], direction[1], 0.0)).normalized()
+        step = d * (speed * (f - 1) / FPS)
+        root.location.x = base[0] + step.x
+        root.location.y = base[1] + step.y
     # fire flicker, driven by frame number so strided chunks agree
     fl = 0.82 + 0.18 * math.sin(f * 1.9) + 0.10 * math.sin(f * 4.7 + 1.3)
     fire_l.energy = 760.0 * fl
