@@ -19,13 +19,17 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://mint.gg/free-3d-models/black-garden-ant
    Status: user approved as candidate/reference; verify actual GLB file is acquired and imported before claiming it is in the project. For animated ant movement, use multiple instances and/or animate transforms; this model itself is static.
 
+4. **Yogurt cup / food cup** — approved as a candidate direction: lightweight free GLB food cup to adapt with yogurt-like surface/material and packaging.
+   Source: https://models.codelove.in/models/food-kit-cup/
+   License: CC0 (as represented in the candidate listing; verify license on download page).
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Add yogurt surface/material during scene setup.
+
 ## Remaining script assets — awaiting individual preview approval
 
-- Yogurt container and yogurt surface
 - Laboratory / researcher workbench environment
 - Lab props and tools explicitly visible in the shot plan
 - Materials, lighting and camera/shot setup (not downloadable assets)
 
 ## Workflow
 
-Show one asset preview and source/license first. Wait for user approval, then add it to the project and move to the next asset. Do not claim a binary model has been downloaded until the file is actually present in the repository.
+Show one asset preview and source/license first. Wait for user approval, then add it to the project and move on. Do not claim a binary model has been downloaded until the file is actually present in the repository.
