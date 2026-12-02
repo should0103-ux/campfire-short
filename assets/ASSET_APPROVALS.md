@@ -1,4 +1,13 @@
-# 3D Short — Asset Source & Approval Tracker
+# START HERE — Approved Assets & Project Handoff
+
+**Project repository:** https://github.com/should0103-ux/campfire-short
+**Single source of truth for approved asset sources, licenses, and batch environment direction:** this file, `assets/ASSET_APPROVALS.md`
+**Story:** researcher + ants + yogurt in a laboratory, about 33 seconds, vertical 9:16.
+**User instruction:** all individually approved assets and the batch-approved environment references below are saved here. In a new chat, open this file first; do not re-search these approved sources unless a link/file is unavailable or its license needs verification.
+**Current approved/source-tracked entries:** 1–22 (characters, ant, yogurt cup, lab props, incubator, analytical balance, wash-up/eyewash, lab prop pack, environment starter, wall modules, partition and refrigerator).
+**Important status:** approvals and source references are saved; this does NOT mean the model binaries have been downloaded, checked, imported, rigged, or animated. Verify each actual file before claiming it is in the scene. Preserve required CC BY creator credits and confirm licenses at download.
+
+---
 
 Story: researcher + ants + yogurt in a laboratory (~33 seconds, vertical 9:16).
 Only use assets after the user approves the preview. Keep licenses and creator credits.
