@@ -60,6 +60,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://grab3d.com/models/props/safety-goggles/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+14. **Laboratory incubator** — compact benchtop incubator with viewing window, controls and feet; free GLB, listing reported CC0 1.0.
+   Source: https://kernelcad.com/catalog/medical/lab-incubator/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
