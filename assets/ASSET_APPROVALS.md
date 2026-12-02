@@ -40,6 +40,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://grab3d.com/models/props/petri-dish/
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+9. **Laboratory beaker** — glass beaker with pouring spout, graduation marks, liquid and stirring rod; GLB, listed CC0 1.0; 5,668 triangles, about 394 KB.
+   Source: https://grab3d.com/models/props/beaker/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
