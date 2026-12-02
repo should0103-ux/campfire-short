@@ -24,9 +24,12 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    License: CC0 (as represented in the candidate listing; verify license on download page).
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Add yogurt surface/material during scene setup.
 
+5. **Laboratory island workbench** — Tevy “Lab Island Bench,” GLB, listed CC0 1.0; 5,012 triangles, approximately 457 KB.
+   Source: https://tevy.dev/models/lab-island-bench
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
-- Laboratory / researcher workbench environment
 - Lab props and tools explicitly visible in the shot plan
 - Materials, lighting and camera/shot setup (not downloadable assets)
 
