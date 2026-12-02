@@ -52,6 +52,10 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://mint.gg/free-3d-models/benchtop-lab-centrifuge
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+12. **Laboratory funnel with filter paper and flask** — glass funnel with filter paper and flask containing liquid; GLB, candidate listing reports CC0 1.0; 13,660 triangles, approximately 558 KB.
+   Source: https://grab3d.com/models/props/lab-funnel/
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
 - Other lab props explicitly visible in the shot plan
