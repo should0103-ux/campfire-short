@@ -28,9 +28,13 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://tevy.dev/models/lab-island-bench
    Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
 
+6. **Test-tube rack** — Tevy “Test Tube Rack,” GLB, listed CC0 1.0; 4,624 triangles, approximately 210 KB.
+   Source: https://tevy.dev/models/test-tube-rack
+   Status: user approved as candidate/reference; actual model binary not yet acquired or imported. Verify license and file on download page.
+
 ## Remaining script assets — awaiting individual preview approval
 
-- Lab props and tools explicitly visible in the shot plan
+- Other lab props explicitly visible in the shot plan
 - Materials, lighting and camera/shot setup (not downloadable assets)
 
 ## Workflow
