@@ -13,13 +13,19 @@ Only use assets after the user approves the preview. Keep licenses and creator c
    Source: https://sketchfab.com/3d-models/rigged-t-pose-human-male-w-50-face-blendshapes-cc7e4596bcd145208a6992c757854c07
    Status: approved as candidate/reference; verify downloaded file, texture quality, and rig before production.
 
+## Approved asset candidates
+
+3. **Black Garden Ant** — realistic textured ant, GLB, CC0 1.0; no attribution required. Static mesh (not rigged/animated); 19,508 triangles, about 1.5 MB with textures embedded.
+   Source: https://mint.gg/free-3d-models/black-garden-ant
+   Status: user approved as candidate/reference; verify actual GLB file is acquired and imported before claiming it is in the project. For animated ant movement, use multiple instances and/or animate transforms; this model itself is static.
+
 ## Remaining script assets — awaiting individual preview approval
 
-- Ants (macro close-ups / colony movement)
 - Yogurt container and yogurt surface
 - Laboratory / researcher workbench environment
 - Lab props and tools explicitly visible in the shot plan
 - Materials, lighting and camera/shot setup (not downloadable assets)
 
 ## Workflow
+
 Show one asset preview and source/license first. Wait for user approval, then add it to the project and move to the next asset. Do not claim a binary model has been downloaded until the file is actually present in the repository.
